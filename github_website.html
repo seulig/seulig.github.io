@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steven Young Eulig</title>
+<meta name="description" content="Researcher in statistical inference, forecasting, and machine learning. Harvard University, IAIFI, Merck.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FAFBFD;
+    --ink:#101820;
+    --muted:#5A6B7E;
+    --cherenkov:#0E5FD8;
+    --pulse-red:#CC4536;
+    --ice:#E8EEF6;
+    --card:#FFFFFF;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#0D1117;
+      --ink:#E9EEF4;
+      --muted:#8A99AB;
+      --cherenkov:#5C9DFF;
+      --pulse-red:#FF7A66;
+      --ice:#1D2735;
+      --card:#141B25;
+    }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.55;
+    display:flex;justify-content:center;
+    padding:2.5rem 1.25rem 4rem;
+  }
+  main{width:100%;max-width:34rem}
+
+  h1{
+    font-size:1.65rem;font-weight:600;letter-spacing:-0.015em;
+    line-height:1.2;
+  }
+  .tagline{
+    margin-top:.55rem;color:var(--muted);font-size:.98rem;
+  }
+  .affil{
+    margin-top:.3rem;
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:.8rem;color:var(--muted);letter-spacing:.01em;
+  }
+
+  /* signature: negative-going PMT trace, two pulse hypotheses overlaid —
+     sharp (blue) vs broad (red), the WavePID timing discriminant */
+  .pulse{display:block;width:100%;height:40px;margin:1.1rem 0 1.4rem}
+  .pulse path{stroke-width:1.6;fill:none;opacity:.9}
+  .pulse .p-blue{stroke:var(--cherenkov)}
+  .pulse .p-red{stroke:var(--pulse-red)}
+  .pulse line{stroke:var(--ice);stroke-width:1}
+
+  .notice{
+    display:inline-block;
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:.78rem;letter-spacing:.01em;
+    color:var(--cherenkov);
+    border:1px solid var(--cherenkov);
+    border-radius:999px;
+    padding:.32rem .8rem;
+    margin-bottom:1.6rem;
+  }
+
+  .section-label{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;
+    color:var(--muted);margin-bottom:.7rem;
+  }
+
+  .papers{list-style:none;display:grid;gap:.65rem;margin-bottom:1.9rem}
+  .papers a{
+    display:block;text-decoration:none;color:inherit;
+    background:var(--card);
+    border:1px solid var(--ice);
+    border-radius:10px;
+    padding:.85rem 1rem;
+    transition:border-color .12s ease;
+  }
+  .papers a:hover,.papers a:focus-visible{border-color:var(--cherenkov)}
+  .papers a:focus-visible{outline:2px solid var(--cherenkov);outline-offset:2px}
+  .p-title{font-weight:600;font-size:.98rem;line-height:1.35}
+  .p-desc{color:var(--muted);font-size:.87rem;margin-top:.2rem}
+  .p-id{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:.74rem;color:var(--cherenkov);margin-top:.45rem;display:block;
+  }
+
+  .links{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.2rem}
+  .links a{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:.85rem;text-decoration:none;
+    color:var(--ink);
+    background:var(--card);
+    border:1px solid var(--ice);
+    border-radius:999px;
+    padding:.5rem 1rem;
+    transition:border-color .12s ease;
+  }
+  .links a:hover,.links a:focus-visible{border-color:var(--cherenkov);color:var(--cherenkov)}
+  .links a:focus-visible{outline:2px solid var(--cherenkov);outline-offset:2px}
+
+  footer{
+    font-size:.82rem;color:var(--muted);
+    border-top:1px solid var(--ice);padding-top:1rem;
+  }
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Steven Young Eulig</h1>
+  <p class="tagline">Statistical inference, machine learning, forecasting, uncertainty quantification, and AI for Science &mdash; extracting weak signals from noisy, high-dimensional time series.</p>
+  <p class="affil">Harvard University, Department of Physics &middot; IceCube &middot; IAIFI &middot; Merck</p>
+
+  <svg class="pulse" viewBox="0 0 544 40" preserveAspectRatio="none" aria-hidden="true">
+    <path class="p-red" d="M0,8 L148,8 C168,8 182,9 192,14 C202,20 208,28 217,28 C227,28 238,18 250,13 C262,9.5 280,8 306,8 L544,8"/>
+    <path class="p-blue" d="M0,8 L158,8 C174,8 181,9 188,16 C194,23 197,34 202,34 C207,34 211,23 217,15 C224,9.5 236,8 254,8 L544,8"/>
+  </svg>
+
+  <span class="notice">ICML 2026 &middot; Spotlight talk &middot; AI for Science Workshop &middot; Sat Jul 11</span>
+
+  <p class="section-label">Papers</p>
+  <ul class="papers">
+    <li><a href="https://arxiv.org/abs/2606.23175">
+      <span class="p-title">Correct Answer, Wrong Mechanism &mdash; When AI Scientists Defend General Claims Their Own Data Contradicts</span>
+      <span class="p-desc">ICML 2026 AI for Science Workshop &middot; spotlight, 1 of 8 among 189 accepted papers</span>
+      <span class="p-id">arXiv:2606.23175</span>
+    </a></li>
+    <li><a href="https://arxiv.org/abs/2607.02078">
+      <span class="p-title">WavePID: Low-energy flavor identification using single-PMT time series in IceCube</span>
+      <span class="p-desc">Likelihood-ratio classifier beyond the production GNN &middot; submitted to JINST</span>
+      <span class="p-id">arXiv:2607.02078</span>
+    </a></li>
+    <li><a href="https://arxiv.org/abs/2511.17788">
+      <span class="p-title">Studies of DOM-level waveform timing for track versus cascade discrimination in IceCube at 5 to 100 GeV</span>
+      <span class="p-desc">Proceedings of TAU 2025, 18th International Workshop on Tau Lepton Physics</span>
+      <span class="p-id">arXiv:2511.17788</span>
+    </a></li>
+    <li><a href="https://arxiv.org/abs/2605.07752">
+      <span class="p-title">MLOps Retraining Strategies and Conformal Prediction for Manufacturing Quality Control</span>
+      <span class="p-desc">Five-year semiconductor materials study &middot; submitted to JIM</span>
+      <span class="p-id">arXiv:2605.07752</span>
+    </a></li>
+  </ul>
+
+  <p class="section-label">Code</p>
+  <ul class="papers">
+    <li><a href="https://github.com/icecube/OMSim">
+      <span class="p-title">icecube/OMSim</span>
+      <span class="p-desc">Geant4 simulation framework for IceCube optical modules &mdash; contributed the WavePID code to track photons by origin</span>
+      <span class="p-id">github.com/icecube/OMSim</span>
+    </a></li>
+    <li><a href="https://github.com/seulig/g4_agent_icml_2026">
+      <span class="p-title">seulig/g4_agent_icml_2026</span>
+      <span class="p-desc">Experiments and analysis code for Correct Answer, Wrong Mechanism (ICML 2026 spotlight paper at the AI for Science Workshop)</span>
+      <span class="p-id">github.com/seulig/g4_agent_icml_2026</span>
+    </a></li>
+  </ul>
+
+  <p class="section-label">Elsewhere</p>
+  <ul class="links">
+    <li><a href="https://scholar.google.com/citations?user=iiuybF8AAAAJ">Google Scholar</a></li>
+    <li><a href="https://github.com/seulig">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/steven-eulig">LinkedIn</a></li>
+    <li><a href="mailto:seulig@fas.harvard.edu">Email</a></li>
+  </ul>
+
+  <footer>
+    <p>seulig@fas.harvard.edu</p>
+  </footer>
+</main>
+</body>
+</html>
